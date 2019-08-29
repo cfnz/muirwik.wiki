@@ -52,3 +52,5 @@ For the demo app which is quite large in terms of components used, it took about
 * Moved button components into their own package. This will involve changing your imports (or just getting the IDE to do it for you). If you have hundreds, you may be able to use IDE refactoring to move the buttons to help out
 
 * Changed the signature of lots of controls, probably the most significant is MButton had some of the earlier parameters changed order. Again, if you have hundreds you might be able to get the IDE refactoring to help, but the IDE will show you the problems, and as mentioned, for a reasonable sized app, it did not take too long to change.
+
+* Doing the above basically changed just about every component... so lots of changes and possibility for harm...
